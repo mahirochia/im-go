@@ -222,14 +222,14 @@ jobs:
           cat changed_lines.json
 
       - name: Download lint results
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v6
         with:
           name: lint-results
           path: ./artifacts
         continue-on-error: true
 
       - name: Download security results
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v6
         with:
           name: security-results
           path: ./artifacts
@@ -510,14 +510,14 @@ jobs:
           fetch-depth: 0
 
       - name: Download lint results
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v6
         with:
           name: lint-results
           path: ./artifacts
         continue-on-error: true
 
       - name: Download security results
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v6
         with:
           name: security-results
           path: ./artifacts
